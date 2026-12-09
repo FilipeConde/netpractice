@@ -16,7 +16,13 @@ this must explain how to run the training interface (e.g., using run.sh), how to
 
 section listing classic references related to the topic (documentation, articles, tutorials, etc.), as well as a description of how AI was used -- specifying for which tasks and which parts of the project.
 
+[O que é protocolo de controle de transmissão TCP/IP? - Fortinet](https://www.fortinet.com/br/resources/cyberglossary/tcp-ip)  
+[O que é IP e o que é TCP? - Cloudflare]()
+
 ## TCP/IP addressing
+
+Puting in simple terms, these are two protocols that work together in order for the internet work well.  
+- **IP** (internet protocol) is the responsible to set and deal with internet addresses. Each device connected to the net 
 
 ## Subnet masks
 
