@@ -4,17 +4,16 @@ _This project has been created as part of the 42 curriculum by fconde-p._
 
 # Description
 
-section that clearly presents the project including its goal and a brief overview;
+This project aims to practice net concepts. And this is it.  :D  
+Well, we must understand how the internet protocols works in depth. Besides the concepts, we must develop the skill to intuitively fix a few network diagrams. At the end we will not mastery net protocols and layers, but will have the skill to search for more knowledge in the right places.
 
 # Instructions
 
-section containing any relevant information about compilation, installation, and/or execution.
-
-this must explain how to run the training interface (e.g., using run.sh), how to export conĄgurations, and submission requirements.
+In order to run the tests we must download and extract a folder from the project page. There is a script that runs the simulation of networks with different topologies. We must, at each diagram, fill and fix the informations able to set to fix the network setting routes, IP ranges and masks.
 
 # Resources
 
-section listing classic references related to the topic (documentation, articles, tutorials, etc.), as well as a description of how AI was used -- specifying for which tasks and which parts of the project.
+A few refferences that were used for this project. No AI was used this time. Lets fight back brain rot!
 
 [O que é protocolo de controle de transmissão TCP/IP? - Fortinet](https://www.fortinet.com/br/resources/cyberglossary/tcp-ip)  
 [O que é IP e o que é TCP? - Cloudflare](https://www.cloudflare.com/pt-br/learning/ddos/glossary/tcp-ip/)  
@@ -57,4 +56,4 @@ The OSI model consists on a seven layers system that compreend the internet comm
 
 # Submission detais
 
-must state that 10 exported configuration files (one per level) must be placed at the repository root.
+We must deliver 10 config files with exercises logs at the repository root and do the chalenge in 15 minutes!
